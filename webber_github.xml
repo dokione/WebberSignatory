@@ -1,0 +1,193 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Script xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Commands>
+    <ScriptAction>
+      <ScriptCommand xsi:type="SeleniumBrowserCreateWebBrowserInstanceCommand" CommandID="e52912b6-f819-4bc2-88d3-018d1d29f8b9" CommandName="SeleniumBrowserCreateWebBrowserInstanceCommand" IsCommented="false" SelectionName="Create Web Browser Instance" DefaultPause="0" LineNumber="1" PauseBeforeExeucution="false" CommandEnabled="true" v_InstanceName="RPABrowser" v_BrowserType="Firefox" v_WebDriverPath="" v_HideTerminalWindow="No" v_BrowserWindowOption="" v_ProfileFolder="" v_HeadlessMode="No" v_SeleniumOptions="" v_WindowHandleResult="" v_BrowserPath="" v_TemporaryProfileFolder="" />
+    </ScriptAction>
+    <ScriptAction>
+      <ScriptCommand xsi:type="BeginIfCommand" CommandID="9ffb7ddb-42a7-4f91-8608-2e5547b0591f" CommandName="BeginIfCommand" IsCommented="false" SelectionName="Begin If" DefaultPause="0" LineNumber="2" PauseBeforeExeucution="false" CommandEnabled="true" v_IfActionType="Numeric Compare">
+        <v_IfActionParameterTable>
+          <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+            <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:MainDataTable="I7AcdionPara18Table101626.011808" msdata:UseCurrentLocale="true">
+              <xs:complexType>
+                <xs:choice minOccurs="0" maxOccurs="unbounded">
+                  <xs:element name="I7AcdionPara18Table101626.011808">
+                    <xs:complexType>
+                      <xs:sequence>
+                        <xs:element name="Parameter_x0020_Name" type="xs:string" minOccurs="0" />
+                        <xs:element name="Parameter_x0020_Value" type="xs:string" minOccurs="0" />
+                      </xs:sequence>
+                    </xs:complexType>
+                  </xs:element>
+                </xs:choice>
+              </xs:complexType>
+            </xs:element>
+          </xs:schema>
+          <diffgr:diffgram xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:diffgr="urn:schemas-microsoft-com:xml-diffgram-v1">
+            <DocumentElement>
+              <I7AcdionPara18Table101626.011808 diffgr:id="I7AcdionPara18Table101626.0118081" msdata:rowOrder="0" diffgr:hasChanges="modified">
+                <Parameter_x0020_Name>Value1</Parameter_x0020_Name>
+                <Parameter_x0020_Value>⦃DateTime.Now.Month⦄</Parameter_x0020_Value>
+              </I7AcdionPara18Table101626.011808>
+              <I7AcdionPara18Table101626.011808 diffgr:id="I7AcdionPara18Table101626.0118082" msdata:rowOrder="1" diffgr:hasChanges="modified">
+                <Parameter_x0020_Name>Operand</Parameter_x0020_Name>
+                <Parameter_x0020_Value>is less than</Parameter_x0020_Value>
+              </I7AcdionPara18Table101626.011808>
+              <I7AcdionPara18Table101626.011808 diffgr:id="I7AcdionPara18Table101626.0118083" msdata:rowOrder="2" diffgr:hasChanges="modified">
+                <Parameter_x0020_Name>Value2</Parameter_x0020_Name>
+                <Parameter_x0020_Value>10</Parameter_x0020_Value>
+              </I7AcdionPara18Table101626.011808>
+            </DocumentElement>
+            <diffgr:before>
+              <I7AcdionPara18Table101626.011808 diffgr:id="I7AcdionPara18Table101626.0118081" msdata:rowOrder="0">
+                <Parameter_x0020_Name>Value1</Parameter_x0020_Name>
+                <Parameter_x0020_Value>{DateTime.Now.Month}</Parameter_x0020_Value>
+              </I7AcdionPara18Table101626.011808>
+              <I7AcdionPara18Table101626.011808 diffgr:id="I7AcdionPara18Table101626.0118082" msdata:rowOrder="1">
+                <Parameter_x0020_Name>Operand</Parameter_x0020_Name>
+                <Parameter_x0020_Value>is less than</Parameter_x0020_Value>
+              </I7AcdionPara18Table101626.011808>
+              <I7AcdionPara18Table101626.011808 diffgr:id="I7AcdionPara18Table101626.0118083" msdata:rowOrder="2">
+                <Parameter_x0020_Name>Value2</Parameter_x0020_Name>
+                <Parameter_x0020_Value>10</Parameter_x0020_Value>
+              </I7AcdionPara18Table101626.011808>
+            </diffgr:before>
+          </diffgr:diffgram>
+        </v_IfActionParameterTable>
+      </ScriptCommand>
+      <AdditionalScriptCommands>
+        <ScriptCommand xsi:type="ReplaceTextCommand" CommandID="827bed5d-2e52-4c13-afb7-5beb0ec078e8" CommandName="ReplaceTextCommand" IsCommented="false" SelectionName="Replace Text" DefaultPause="0" LineNumber="3" PauseBeforeExeucution="false" CommandEnabled="true" v_userVariableName="⦃DateTime.Now.Month⦄" v_replacementText="0" v_replacementValue="" v_applyToVariableName="⦃honap⦄" />
+      </AdditionalScriptCommands>
+      <AdditionalScriptCommands>
+        <ScriptCommand xsi:type="ElseCommand" CommandID="cf578ef1-7e25-4d60-adbe-385d409317d7" CommandName="ElseCommand" IsCommented="false" SelectionName="Else" DefaultPause="0" LineNumber="4" PauseBeforeExeucution="false" CommandEnabled="true" />
+      </AdditionalScriptCommands>
+      <AdditionalScriptCommands>
+        <ScriptCommand xsi:type="ReplaceTextCommand" CommandID="b6f101df-1486-4d86-96c1-2668daf7691c" CommandName="ReplaceTextCommand" IsCommented="false" SelectionName="Replace Text" DefaultPause="0" LineNumber="5" PauseBeforeExeucution="false" CommandEnabled="true" v_userVariableName="⦃DateTime.Now.Month⦄" v_replacementText="00" v_replacementValue="" v_applyToVariableName="⦃honap⦄" />
+      </AdditionalScriptCommands>
+      <AdditionalScriptCommands>
+        <ScriptCommand xsi:type="EndIfCommand" CommandID="981e3b62-2851-479c-adfc-b7b3764e935a" CommandName="EndIfCommand" IsCommented="false" SelectionName="End If" DefaultPause="0" LineNumber="6" PauseBeforeExeucution="false" CommandEnabled="true" />
+      </AdditionalScriptCommands>
+    </ScriptAction>
+    <ScriptAction>
+      <ScriptCommand xsi:type="SeleniumBrowserNavigateToURLCommand" CommandID="339d782d-b598-4071-b992-649d44203085" CommandName="SeleniumBrowserNavigateToURLCommand" IsCommented="false" SelectionName="Navigate To URL" DefaultPause="0" LineNumber="7" PauseBeforeExeucution="false" CommandEnabled="true" v_InstanceName="RPABrowser" v_WhenFailAction="" v_URL="https://webber.novitax.hu/bejelentkezes" v_UseHttps="" />
+    </ScriptAction>
+    <ScriptAction>
+      <ScriptCommand xsi:type="BeginIfCommand" CommandID="bc342047-cc7c-424c-8378-dde6fae6b852" CommandName="BeginIfCommand" IsCommented="false" SelectionName="Begin If" DefaultPause="0" LineNumber="8" PauseBeforeExeucution="false" CommandEnabled="true" v_IfActionType="Web Element Exists">
+        <v_IfActionParameterTable>
+          <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+            <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:MainDataTable="I9AcdionPara59Table052726.105929" msdata:UseCurrentLocale="true">
+              <xs:complexType>
+                <xs:choice minOccurs="0" maxOccurs="unbounded">
+                  <xs:element name="I9AcdionPara59Table052726.105929">
+                    <xs:complexType>
+                      <xs:sequence>
+                        <xs:element name="Parameter_x0020_Name" type="xs:string" minOccurs="0" />
+                        <xs:element name="Parameter_x0020_Value" type="xs:string" minOccurs="0" />
+                      </xs:sequence>
+                    </xs:complexType>
+                  </xs:element>
+                </xs:choice>
+              </xs:complexType>
+            </xs:element>
+          </xs:schema>
+          <diffgr:diffgram xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:diffgr="urn:schemas-microsoft-com:xml-diffgram-v1">
+            <DocumentElement>
+              <I9AcdionPara59Table052726.105929 diffgr:id="I9AcdionPara59Table052726.1059291" msdata:rowOrder="0" diffgr:hasChanges="modified">
+                <Parameter_x0020_Name>WebBrowser Instance Name</Parameter_x0020_Name>
+                <Parameter_x0020_Value>RPABrowser</Parameter_x0020_Value>
+              </I9AcdionPara59Table052726.105929>
+              <I9AcdionPara59Table052726.105929 diffgr:id="I9AcdionPara59Table052726.1059292" msdata:rowOrder="1" diffgr:hasChanges="modified">
+                <Parameter_x0020_Name>Element Search Method</Parameter_x0020_Name>
+                <Parameter_x0020_Value>Find Element By ID</Parameter_x0020_Value>
+              </I9AcdionPara59Table052726.105929>
+              <I9AcdionPara59Table052726.105929 diffgr:id="I9AcdionPara59Table052726.1059293" msdata:rowOrder="2" diffgr:hasChanges="modified">
+                <Parameter_x0020_Name>Element Search Parameter</Parameter_x0020_Name>
+                <Parameter_x0020_Value>inputEmail</Parameter_x0020_Value>
+              </I9AcdionPara59Table052726.105929>
+            </DocumentElement>
+            <diffgr:before>
+              <I9AcdionPara59Table052726.105929 diffgr:id="I9AcdionPara59Table052726.1059291" msdata:rowOrder="0">
+                <Parameter_x0020_Name>WebBrowser Instance Name</Parameter_x0020_Name>
+                <Parameter_x0020_Value>RPABrowser</Parameter_x0020_Value>
+              </I9AcdionPara59Table052726.105929>
+              <I9AcdionPara59Table052726.105929 diffgr:id="I9AcdionPara59Table052726.1059292" msdata:rowOrder="1">
+                <Parameter_x0020_Name>Element Search Method</Parameter_x0020_Name>
+                <Parameter_x0020_Value>Find Element By ID</Parameter_x0020_Value>
+              </I9AcdionPara59Table052726.105929>
+              <I9AcdionPara59Table052726.105929 diffgr:id="I9AcdionPara59Table052726.1059293" msdata:rowOrder="2">
+                <Parameter_x0020_Name>Element Search Parameter</Parameter_x0020_Name>
+                <Parameter_x0020_Value>inputEmail</Parameter_x0020_Value>
+              </I9AcdionPara59Table052726.105929>
+            </diffgr:before>
+          </diffgr:diffgram>
+        </v_IfActionParameterTable>
+      </ScriptCommand>
+      <AdditionalScriptCommands>
+        <ScriptCommand xsi:type="SeleniumBrowserSearchWebElementCommand" CommandID="d610afa7-6f76-4cc2-bbc0-f2a21653321e" CommandName="SeleniumBrowserSearchWebElementCommand" IsCommented="false" SelectionName="Search WebElement" DefaultPause="0" LineNumber="9" PauseBeforeExeucution="false" CommandEnabled="true" v_InstanceName="RPABrowser" v_Result="inputEmail" v_SearchMethod="Find Element By ID" v_SearchParameter="inputEmail" v_WaitTimeForWebElement="120" v_WebElementIndex="" />
+      </AdditionalScriptCommands>
+      <AdditionalScriptCommands>
+        <ScriptCommand xsi:type="SeleniumBrowserSearchWebElementCommand" CommandID="9482e2f8-00ce-43f0-9e39-e474e929e18e" CommandName="SeleniumBrowserSearchWebElementCommand" IsCommented="false" SelectionName="Search WebElement" DefaultPause="0" LineNumber="10" PauseBeforeExeucution="false" CommandEnabled="true" v_InstanceName="RPABrowser" v_Result="inputPassword" v_SearchMethod="Find Element By ID" v_SearchParameter="inputPassword" v_WaitTimeForWebElement="120" v_WebElementIndex="" />
+      </AdditionalScriptCommands>
+      <AdditionalScriptCommands>
+        <ScriptCommand xsi:type="SeleniumBrowserSearchWebElementCommand" CommandID="afdcd3bf-07e6-4c0d-8848-3cef10b6fd86" CommandName="SeleniumBrowserSearchWebElementCommand" IsCommented="false" SelectionName="Search WebElement" DefaultPause="0" LineNumber="11" PauseBeforeExeucution="false" CommandEnabled="true" v_InstanceName="RPABrowser" v_Result="loginButton" v_SearchMethod="Find Element By CSS Selector" v_SearchParameter="[type=submit]" v_WaitTimeForWebElement="120" v_WebElementIndex="" />
+      </AdditionalScriptCommands>
+      <AdditionalScriptCommands>
+        <ScriptCommand xsi:type="SeleniumBrowserSetTextToWebElementCommand" CommandID="02e654a7-c500-4051-ac68-c872f7ded742" CommandName="SeleniumBrowserSetTextToWebElementCommand" IsCommented="false" SelectionName="Set Text To WebElement" DefaultPause="0" LineNumber="12" PauseBeforeExeucution="false" CommandEnabled="true" v_WebElement="⦃inputEmail⦄" v_WhenFailAction="" v_ScrollToWebElement="" v_TextToSet="your@email.com" v_ClearTextBeforeSetting="" v_EncryptedText="" />
+      </AdditionalScriptCommands>
+      <AdditionalScriptCommands>
+        <ScriptCommand xsi:type="SeleniumBrowserSetTextToWebElementCommand" CommandID="796bf2ba-4837-488b-9753-2d1a81173d98" CommandName="SeleniumBrowserSetTextToWebElementCommand" IsCommented="false" SelectionName="Set Text To WebElement" DefaultPause="0" LineNumber="13" PauseBeforeExeucution="false" CommandEnabled="true" v_WebElement="⦃inputPassword⦄" v_WhenFailAction="" v_ScrollToWebElement="" v_TextToSet="password" v_ClearTextBeforeSetting="Yes" v_EncryptedText="No" />
+      </AdditionalScriptCommands>
+      <AdditionalScriptCommands>
+        <ScriptCommand xsi:type="SeleniumBrowserClickWebElementCommand" CommandID="5edd3d59-5e51-4676-bf69-301fea27695b" CommandName="SeleniumBrowserClickWebElementCommand" IsCommented="false" SelectionName="Click WebElement" DefaultPause="0" LineNumber="14" PauseBeforeExeucution="false" CommandEnabled="true" v_WebElement="⦃loginButton⦄" v_WhenFailAction="" v_ScrollToWebElement="" v_ClickType="Invoke Click" v_XOffset="0" v_YOffset="0" />
+      </AdditionalScriptCommands>
+      <AdditionalScriptCommands>
+        <ScriptCommand xsi:type="EndIfCommand" CommandID="4d702c23-664c-41a1-8a42-fcd5bd49cabe" CommandName="EndIfCommand" IsCommented="false" SelectionName="End If" DefaultPause="0" LineNumber="15" PauseBeforeExeucution="false" CommandEnabled="true" />
+      </AdditionalScriptCommands>
+    </ScriptAction>
+    <ScriptAction>
+      <ScriptCommand xsi:type="SeleniumBrowserResizeWebBrowserCommand" CommandID="bd0856de-c161-486c-ba23-2d7e24169d16" CommandName="SeleniumBrowserResizeWebBrowserCommand" IsCommented="false" SelectionName="Resize Web Browser" DefaultPause="0" LineNumber="16" PauseBeforeExeucution="false" CommandEnabled="true" v_InstanceName="RPABrowser" v_WhenFailAction="" v_BrowserWidth="1900" v_BrowserHeight="1000" />
+    </ScriptAction>
+    <ScriptAction>
+      <ScriptCommand xsi:type="SeleniumBrowserNavigateToURLCommand" CommandID="364420c5-eb35-437e-a6db-bc25186d519a" CommandName="SeleniumBrowserNavigateToURLCommand" IsCommented="false" SelectionName="Navigate To URL" DefaultPause="0" LineNumber="17" PauseBeforeExeucution="false" CommandEnabled="true" v_InstanceName="RPABrowser" v_WhenFailAction="" v_URL="https://webber.novitax.hu/jelenleteim/⦃honap⦄" v_UseHttps="" />
+    </ScriptAction>
+    <ScriptAction>
+      <ScriptCommand xsi:type="SeleniumBrowserSearchWebElementCommand" CommandID="d7c9ebc5-a856-408c-a34b-fba933220017" CommandName="SeleniumBrowserSearchWebElementCommand" IsCommented="false" SelectionName="Search WebElement" DefaultPause="0" LineNumber="18" PauseBeforeExeucution="false" CommandEnabled="true" v_InstanceName="RPABrowser" v_Result="signButton" v_SearchMethod="Find Element By ID" v_SearchParameter="attendance_edit_submit" v_WaitTimeForWebElement="120" v_WebElementIndex="" />
+    </ScriptAction>
+    <ScriptAction>
+      <ScriptCommand xsi:type="SeleniumBrowserExecuteJavaScriptFromCodeCommand" CommandID="a31b060c-6218-4c51-a749-59399a39a210" CommandName="SeleniumBrowserExecuteJavaScriptFromCodeCommand" IsCommented="false" SelectionName="Execute JavaScript From Code" DefaultPause="0" LineNumber="19" PauseBeforeExeucution="false" CommandEnabled="true" v_InstanceName="RPABrowser" v_WhenFailAction="" v_Arguments="" v_Result="" v_ScriptCode="document.getElementById('attendance_edit_submit').click();" />
+    </ScriptAction>
+    <ScriptAction>
+      <ScriptCommand xsi:type="SeleniumBrowserResizeWebBrowserCommand" CommandID="b36ec254-d569-4f98-8ddf-4531724c5fdb" CommandName="SeleniumBrowserResizeWebBrowserCommand" IsCommented="false" SelectionName="Resize Web Browser" DefaultPause="0" LineNumber="20" PauseBeforeExeucution="false" CommandEnabled="true" v_InstanceName="RPABrowser" v_WhenFailAction="" v_BrowserWidth="640" v_BrowserHeight="450" />
+    </ScriptAction>
+    <ScriptAction>
+      <ScriptCommand xsi:type="SeleniumBrowserCloseWebBrowserInstanceCommand" CommandID="642fa37a-6d05-417d-94b9-1dd74e1236ec" CommandName="SeleniumBrowserCloseWebBrowserInstanceCommand" IsCommented="false" SelectionName="Close Web Browser Instance" DefaultPause="0" LineNumber="21" PauseBeforeExeucution="false" CommandEnabled="true" v_InstanceName="RPABrowser" v_WhenFailAction="" v_DeleteProfileFolder="" />
+    </ScriptAction>
+  </Commands>
+  <Info>
+    <TasktVersion>3.5.2.78</TasktVersion>
+    <Author>Gábor Feitscher</Author>
+    <LastRunTime>2026-10-16T13:20:58.1143929+02:00</LastRunTime>
+    <RunTimes>49</RunTimes>
+    <Revision>54</Revision>
+    <ScriptVersion>1.0</ScriptVersion>
+    <Description>Webbér aláírás</Description>
+  </Info>
+  <Variables>
+    <ScriptVariable>
+      <VariableName>honap</VariableName>
+      <VariableValue xsi:type="xsd:string"></VariableValue>
+    </ScriptVariable>
+    <ScriptVariable>
+      <VariableName>inputEmail</VariableName>
+      <VariableValue xsi:type="xsd:string"></VariableValue>
+    </ScriptVariable>
+    <ScriptVariable>
+      <VariableName>loginButton</VariableName>
+      <VariableValue xsi:type="xsd:string"></VariableValue>
+    </ScriptVariable>
+    <ScriptVariable>
+      <VariableName>signButton</VariableName>
+      <VariableValue xsi:type="xsd:string"></VariableValue>
+    </ScriptVariable>
+  </Variables>
+</Script>
